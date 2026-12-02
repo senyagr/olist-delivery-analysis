@@ -44,9 +44,11 @@
 3.  Открой ноутбук `notebooks/olist_delivery_delay_analysis.ipynb` и выполни `Kernel → Restart & Run All`.
 
 ## Структура репозитория
+
+```text
 olist-delivery-analysis/
-├── data/ # Исходные данные (не включены в репозиторий, скачиваются отдельно)
-├── notebooks/ # Jupyter ноутбуки
-│ └── olist_delivery_delay_analysis.ipynb
-├── .gitignore
-└── README.md
+├── data/               # Исходные данные (скачиваются отдельно)
+├── notebooks/          # Jupyter ноутбуки
+│   └── olist_delivery_delay_analysis.ipynb
+├── .gitignore          # Исключения для Git
+└── README.md           # Описание проекта
