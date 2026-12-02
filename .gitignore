@@ -1,0 +1,7 @@
+# Данные
+data/*.csv
+
+# Служебные файлы
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
